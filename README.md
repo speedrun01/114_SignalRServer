@@ -21,20 +21,19 @@
 
 ## 安裝與啟動方式
 
-### 1. 下載原始碼
-
 ```bash
+1. 下載原始碼
 git clone https://github.com/your-username/SignalRServer.git
 cd SignalRServer
 
-### 2. 還原套件
+2. 還原套件
 
 dotnet restore
 
-### 3. 編譯專案
+3. 編譯專案
 
 dotnet build
 
-### 4. 啟動伺服器
+4. 啟動伺服器
 
 dotnet run
