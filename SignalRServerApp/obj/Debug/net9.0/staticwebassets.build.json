@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "wokrB2MV3vfkXpKnfAnGaEefwidDTvxg38mrVsI1JF4=",
+  "Source": "SignalRServerApp",
+  "BasePath": "_content/SignalRServerApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
