@@ -35,3 +35,14 @@ D:\Michael專案\SignalRServer\SignalRServerApp\obj\Debug\net9.0\refint\SignalRS
 D:\Michael專案\SignalRServer\SignalRServerApp\obj\Debug\net9.0\SignalRServerApp.pdb
 D:\Michael專案\SignalRServer\SignalRServerApp\obj\Debug\net9.0\SignalRServerApp.genruntimeconfig.cache
 D:\Michael專案\SignalRServer\SignalRServerApp\obj\Debug\net9.0\ref\SignalRServerApp.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\obj\Debug\net9.0\SignalRServerApp.sourcelink.json
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\FirebaseAdmin.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Google.Api.Gax.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Google.Api.Gax.Rest.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Google.Apis.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Google.Apis.Auth.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Google.Apis.Core.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\System.CodeDom.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\System.Management.dll
+D:\Michael專案\SignalRServer\SignalRServerApp\bin\Debug\net9.0\runtimes\win\lib\net7.0\System.Management.dll
